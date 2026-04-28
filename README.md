@@ -18,9 +18,6 @@ The system enables users to practice yoga independently with guidance similar to
 - **Project Type:**  
   Research-Based Project
 
-- **Domain:**  
-  Artificial Intelligence | Computer Vision | Web Development | HealthTech
-
 ---
 
 ## 👥 Team Details
@@ -33,8 +30,6 @@ The system enables users to practice yoga independently with guidance similar to
 - **Institution:**  
   Chitkara University Institute of Engineering and Technology, Punjab  
 
-- **Course:**  
-  Bachelor of Engineering (Computer Science and Engineering)
 
 ---
 
@@ -52,7 +47,6 @@ The system enables users to practice yoga independently with guidance similar to
 
 ### 🔹 AI / ML
 - MediaPipe Pose (BlazePose)  
-- TensorFlow.js  
 
 ### 🔹 Database
 - MongoDB Atlas  
